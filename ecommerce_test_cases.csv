@@ -9,3 +9,17 @@ TC_007,TS_006,Sorting,Sort by name A to Z,"1. Log in 2. Select Name A to Z",Name
 TC_008,TS_006,Sorting,Sort by name Z to A,"1. Log in 2. Select Name Z to A",Name Z to A,Products appear in descending alphabetical order,,Not Executed
 TC_009,TS_007,Sorting,Sort by price low to high,"1. Log in 2. Select Price low to high",Price low to high,Products appear in ascending price order,,Not Executed
 TC_010,TS_007,Sorting,Sort by price high to low,"1. Log in 2. Select Price high to low",Price high to low,Products appear in descending price order,,Not Executed
+TC_011,TS_008,Product Details,Product details validation,"1. Log in 2. Open a product 3. Compare details with inventory",Any product,Product name and price match the inventory listing,,Not Executed
+TC_012,TS_009,Cart,Add single product,"1. Log in 2. Click Add to cart for one product 3. Open cart",Sauce Labs Backpack,Selected product appears in cart,,Not Executed
+TC_013,TS_010,Cart,Add multiple products,"1. Add two different products 2. Open cart",Backpack and Bike Light,Both selected products appear in cart,,Not Executed
+TC_014,TS_011,Cart,Validate cart badge,"1. Add two products 2. Check cart badge",2 products,Cart badge displays 2,,Not Executed
+TC_015,TS_012,Cart,Remove product,"1. Add a product 2. Open cart 3. Click Remove",Any product,Product is removed and cart badge is updated,,Not Executed
+TC_016,TS_013,Checkout,Checkout with valid details,"1. Add product 2. Open cart 3. Click Checkout 4. Enter valid details 5. Click Continue",Test User 12345,Order overview page is displayed,,Not Executed
+TC_017,TS_014,Checkout,Missing first name,"1. Proceed to checkout 2. Leave first name blank 3. Fill other fields 4. Click Continue",Blank first name,Required first name error is displayed,,Not Executed
+TC_018,TS_014,Checkout,Missing last name,"1. Proceed to checkout 2. Leave last name blank 3. Fill other fields 4. Click Continue",Blank last name,Required last name error is displayed,,Not Executed
+TC_019,TS_014,Checkout,Missing postal code,"1. Proceed to checkout 2. Leave postal code blank 3. Fill other fields 4. Click Continue",Blank postal code,Required postal code error is displayed,,Not Executed
+TC_020,TS_015,Order Overview,Validate order total,"1. Add products 2. Complete checkout information 3. Review order overview",Selected product prices,Total equals item subtotal plus displayed tax,,Not Executed
+TC_021,TS_016,Checkout,Cancel checkout,"1. Proceed to checkout 2. Click Cancel",N/A,User returns to cart,,Not Executed
+TC_022,TS_017,Order Confirmation,Complete order,"1. Add product 2. Complete checkout information 3. Click Continue 4. Click Finish",Valid customer details,Order confirmation message is displayed,,Not Executed
+TC_023,TS_018,Navigation,Return to inventory,"1. Open cart 2. Click Continue Shopping",N/A,Inventory page is displayed,,Not Executed
+TC_024,TS_019,Logout,User logout,"1. Log in 2. Open menu 3. Click Logout",standard_user,User returns to login page,,Not Executed
