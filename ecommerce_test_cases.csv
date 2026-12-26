@@ -1,5 +1,5 @@
 Test Case ID,Scenario ID,Module,Test Scenario,Test Steps,Test Data,Expected Result,Actual Result,Status
-TC_001,TS_001,Login,Valid login,"1. Open SauceDemo 2. Enter username and password 3. Click Login",standard_user / secret_sauce,Inventory page is displayed,,Not Executed
+TC_001,TS_001,Login,Valid login,"1. Open SauceDemo 2. Enter username and password 3. Click Login",standard_user / secret_sauce,Inventory page is displayed,User successfully logged in and inventory page was displayed,PASS
 TC_002,TS_002,Login,Invalid login,"1. Open SauceDemo 2. Enter invalid credentials 3. Click Login",invalid_user / invalid_pass,An error message is displayed and login is blocked,,Not Executed
 TC_003,TS_003,Login,Login with empty username,"1. Leave username blank 2. Enter password 3. Click Login",Blank username / secret_sauce,Username is required error is displayed,,Not Executed
 TC_004,TS_003,Login,Login with empty password,"1. Enter username 2. Leave password blank 3. Click Login",standard_user / blank password,Password is required error is displayed,,Not Executed
