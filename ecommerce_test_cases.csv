@@ -1,0 +1,9 @@
+﻿ID,Module,Scenario,Precondition,Steps,Test Data,Expected Result,Actual Result,Status
+TC-001,Login,Valid login,Registered active user,1. Open login; 2. Enter valid credentials; 3. Click Login,Valid test account,User is redirected to account or home page,,Not Run
+TC-002,Login,Invalid password,Registered active user,1. Open login; 2. Enter valid email and invalid password; 3. Click Login,Valid email; invalid password,Error shown and user remains logged out,,Not Run
+TC-003,Login,Empty required fields,Login page open,1. Leave email and password blank; 2. Click Login,Blank fields,Required field validation displayed,,Not Run
+TC-004,Search,Search existing product,Products available,1. Enter product name; 2. Submit search,Existing product name,Matching products displayed,,Not Run
+TC-005,Search,Search with no results,Products available,1. Enter nonexistent product; 2. Submit search,Nonexistent product,No results message displayed,,Not Run
+TC-006,Cart,Add available product,Product in stock,1. Open product; 2. Add to cart; 3. Open cart,Quantity 1,Correct product and quantity appear in cart,,Not Run
+TC-007,Cart,Remove product,Cart contains product,1. Open cart; 2. Remove product,Existing cart item,Item removed and total updated,,Not Run
+TC-008,Checkout,Complete order,Signed in; cart has in-stock item,1. Open checkout; 2. Enter valid shipping details; 3. Use sandbox payment; 4. Place order,Valid test address; sandbox payment,Order confirmation displayed with order ID,,Not Run
