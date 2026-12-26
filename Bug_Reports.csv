@@ -1,0 +1,11 @@
+Bug ID,Module,Bug Title,Severity,Priority,Steps to Reproduce,Expected Result,Actual Result,Status
+BUG_001,Login,User cannot login with valid credentials,Critical,High,"1. Open login page 2. Enter valid credentials 3. Click Login","User should login successfully","System displays invalid credentials error",Open
+BUG_002,Registration,Registration accepted without mandatory email,High,High,"1. Open registration page 2. Leave email blank 3. Submit form","Mandatory email validation should appear","Registration completed without email",Open
+BUG_003,Search,Search returns irrelevant products,Medium,High,"1. Search for shoes 2. View search results","Only relevant products should appear","Unrelated products are displayed",Open
+BUG_004,Cart,Cart total is incorrect after quantity update,High,High,"1. Add product to cart 2. Update quantity 3. Check total","Total should be calculated correctly","Incorrect total is displayed",Open
+BUG_005,Checkout,Checkout allowed with missing address,High,High,"1. Add product to cart 2. Proceed to checkout 3. Leave address blank 4. Submit","Address validation should appear","User proceeds without address",Open
+BUG_006,Payment,Payment failure message is not displayed,High,High,"1. Proceed to payment 2. Simulate failed payment","Appropriate error message should appear","Blank page is displayed",Open
+BUG_007,Order,Order confirmation number missing,High,High,"1. Complete test order 2. View confirmation page","Unique order number should be displayed","Order number is missing",Open
+BUG_008,Product,Product image is misaligned,Low,Low,"1. Open product details page 2. View product image","Image should be properly aligned","Image is misaligned",Open
+BUG_009,Cart,Remove button label has spelling mistake,Low,Low,"1. Add product to cart 2. View remove button","Correct spelling should appear","Incorrect spelling is displayed",Open
+BUG_010,Login,Password field placeholder is incorrect,Low,Medium,"1. Open login page 2. View password field","Password placeholder should be correct","Incorrect placeholder is displayed",Open
