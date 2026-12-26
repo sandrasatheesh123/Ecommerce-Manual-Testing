@@ -1,9 +1,11 @@
-﻿ID,Module,Scenario,Precondition,Steps,Test Data,Expected Result,Actual Result,Status
-TC-001,Login,Valid login,Registered active user,1. Open login; 2. Enter valid credentials; 3. Click Login,Valid test account,User is redirected to account or home page,,Not Run
-TC-002,Login,Invalid password,Registered active user,1. Open login; 2. Enter valid email and invalid password; 3. Click Login,Valid email; invalid password,Error shown and user remains logged out,,Not Run
-TC-003,Login,Empty required fields,Login page open,1. Leave email and password blank; 2. Click Login,Blank fields,Required field validation displayed,,Not Run
-TC-004,Search,Search existing product,Products available,1. Enter product name; 2. Submit search,Existing product name,Matching products displayed,,Not Run
-TC-005,Search,Search with no results,Products available,1. Enter nonexistent product; 2. Submit search,Nonexistent product,No results message displayed,,Not Run
-TC-006,Cart,Add available product,Product in stock,1. Open product; 2. Add to cart; 3. Open cart,Quantity 1,Correct product and quantity appear in cart,,Not Run
-TC-007,Cart,Remove product,Cart contains product,1. Open cart; 2. Remove product,Existing cart item,Item removed and total updated,,Not Run
-TC-008,Checkout,Complete order,Signed in; cart has in-stock item,1. Open checkout; 2. Enter valid shipping details; 3. Use sandbox payment; 4. Place order,Valid test address; sandbox payment,Order confirmation displayed with order ID,,Not Run
+Test Case ID,Scenario ID,Module,Test Scenario,Test Steps,Test Data,Expected Result,Actual Result,Status
+TC_001,TS_001,Login,Valid login,"1. Open SauceDemo 2. Enter username and password 3. Click Login",standard_user / secret_sauce,Inventory page is displayed,,Not Executed
+TC_002,TS_002,Login,Invalid login,"1. Open SauceDemo 2. Enter invalid credentials 3. Click Login",invalid_user / invalid_pass,An error message is displayed and login is blocked,,Not Executed
+TC_003,TS_003,Login,Login with empty username,"1. Leave username blank 2. Enter password 3. Click Login",Blank username / secret_sauce,Username is required error is displayed,,Not Executed
+TC_004,TS_003,Login,Login with empty password,"1. Enter username 2. Leave password blank 3. Click Login",standard_user / blank password,Password is required error is displayed,,Not Executed
+TC_005,TS_004,Login,Locked-out user login,"1. Enter locked-out username 2. Enter password 3. Click Login",locked_out_user / secret_sauce,Locked-out user error is displayed,,Not Executed
+TC_006,TS_005,Inventory,Product listing,"1. Log in 2. Review the inventory page",standard_user,Product names images and prices are displayed,,Not Executed
+TC_007,TS_006,Sorting,Sort by name A to Z,"1. Log in 2. Select Name A to Z",Name A to Z,Products appear in ascending alphabetical order,,Not Executed
+TC_008,TS_006,Sorting,Sort by name Z to A,"1. Log in 2. Select Name Z to A",Name Z to A,Products appear in descending alphabetical order,,Not Executed
+TC_009,TS_007,Sorting,Sort by price low to high,"1. Log in 2. Select Price low to high",Price low to high,Products appear in ascending price order,,Not Executed
+TC_010,TS_007,Sorting,Sort by price high to low,"1. Log in 2. Select Price high to low",Price high to low,Products appear in descending price order,,Not Executed
